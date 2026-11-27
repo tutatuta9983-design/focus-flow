@@ -1,0 +1,38 @@
+HTML
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>シンプル・タスクボード</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Simple Task Board</h1>
+      <p>今日のタスクをスマートに管理しよう</p>
+    </header>
+
+    <form id="task-form" class="input-group">
+      <input type="text" id="task-input" placeholder="新しいタスクを入力..." required autocomplete="off">
+      <button type="submit">追加</button>
+    </form>
+
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-filter="all">すべて</button>
+      <button class="filter-btn" data-filter="active">未完了</button>
+      <button class="filter-btn" data-filter="completed">完了済み</button>
+    </div>
+
+    <ul id="task-list" class="task-list"></ul>
+
+    <footer>
+      <span id="task-count">残りタスク: 0件</span>
+      <button id="clear-completed" class="clear-btn">完了済みを一括削除</button>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
